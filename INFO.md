@@ -6,3 +6,4 @@ first line
 second line
 second line
 second line
+что-то
